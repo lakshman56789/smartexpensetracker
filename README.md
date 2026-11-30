@@ -1,4 +1,4 @@
-# SpendWise — Personal Expense Tracker
+# Smart Expense Tracker
 
 SpendWise is a local personal-finance tracker with an HTML/CSS/JavaScript interface and a **C++ HTTP backend**. Python is not required.
 
